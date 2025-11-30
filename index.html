@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Color picker App</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Color pick you want</h1>
+        <input type="color" id="color-picker" value="#ff0000" onchange="updateColor()">
+        <p>Selected Color: <span id="color-code">#ff0000</span></p>
+        <div id="color-display" class="colorBox"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
